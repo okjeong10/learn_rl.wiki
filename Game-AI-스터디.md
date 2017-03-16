@@ -7,7 +7,9 @@
 - 2회 (2017/03/17)
   - 개발 환경 설정
     - BWAPI 설치 및 예제 AI 실행하기 (링크 추가 예정)
-    - BWAPI 구조 분석
+    - 예제 AI 코드 분석
+    - 젤나가 관련 자료 ([링크](http://cilab.sejong.ac.kr/home/lib/exe/fetch.php?media=public:paper:2012:ctkorea_2012_ho_chul_cho.pdf))
+
 
 - 3회 (미정)
   - 주어진 일꾼으로 자원캐기
