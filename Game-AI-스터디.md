@@ -10,8 +10,11 @@
       - Single machine setting
         - [linux torchcraft server(wine)](https://github.com/TorchCraft/TorchCraft/blob/master/docs/user/bwapi_on_linux.md) + [linux torchcraft client](https://github.com/TorchCraft/TorchCraft/blob/master/docs/user/installation.md#installing-the-torch-client-linux)
     - [ZeroBrain IDE](https://studio.zerobrane.com/download?not-this-time)
-    - [simple_dll.lua](https://github.com/TorchCraft/TorchCraft/blob/master/examples/simple_dll.lua) 코드 리뷰
-
+  - 예제 코드 리뷰
+    - [simple_dll.lua](https://github.com/TorchCraft/TorchCraft/blob/master/examples/simple_dll.lua)
+  - torch 디버깅
+    - [torchcraft 서버 실행](https://github.com/TorchCraft/TorchCraft/blob/master/docs/user/bwapi_on_linux.md#running-aimodule)
+    - [환경 세팅 및 디버깅](http://notebook.kulchenko.com/zerobrane/torch-debugging-with-zerobrane-studio)
 
 - 3회 (미정)
   - 마이크로 컨트롤 예제
