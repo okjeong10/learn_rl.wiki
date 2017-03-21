@@ -5,7 +5,7 @@
       - environment, agent, state, action, reward, episode, Q value, Q table, Q learning
 
 - 2회 (미정)
-  - [개발 환경 설정](https://github.com/okjeong10/learn_rl/wiki/TorchCraft---Python-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
+  - [개발 환경 설정](https://github.com/okjeong10/learn_rl/wiki/BWAPI---TorchCraft---Python-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
   - 예제 코드 리뷰 및 디버깅
     - [attack_weakest.py](https://github.com/deepcraft/torchcraft-py/blob/master/examples/attack_weakest.py)
 
