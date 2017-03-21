@@ -10,10 +10,9 @@ sudo apt-get install wine
 * 와인으로 C:\StarCraft 경로에 성치후 1.16.1 로 업데이트
 * 혹은, 윈도우의 설치본이나 포터블 버전을 ~/.wine/drive_c/StarCraft 에 복사한다
 * 실행파일의 경로는 '~/.wine/drive_c/StarCraft/StarCraft.exe' 이어야 함
-```
-* 등록된 유저가 없을 경우 스타크래프트를 실행하여 Single play > Custom 모드 에서 유저 아이디를 추가한다.
+* 등록된 유저가 없을 경우 스타크래프트를 실행하여 Single play > Custom 모드 에서 유저 아이디를 추가한다
 
-## BWAPI 설치
+## BWAPI설치
 * [BWAPI 4.1.2](https://github.com/bwapi/bwapi/releases) 실행파일을 내려받아 설치
 ```bash
 curl https://github.com/bwapi/bwapi/releases/download/v4.1.2/BWAPI_412_Setup.exe
