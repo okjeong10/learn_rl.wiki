@@ -4,15 +4,17 @@
     - 강화학습이란?
       - environment, agent, state, action, reward, episode, Q value, Q table, Q learning
 
-- 2회 (2017/03/17)
+- 2회 (미정)
   - 개발 환경 설정
-    - BWAPI 설치 및 예제 AI 실행하기 (링크 추가 예정)
-    - 예제 AI 코드 분석
-    - 젤나가 관련 자료 ([링크](http://cilab.sejong.ac.kr/home/lib/exe/fetch.php?media=public:paper:2012:ctkorea_2012_ho_chul_cho.pdf))
+    - TorchCraft (1.2.1 tested)
+      - Single machine setting
+        - [linux torchcraft server(wine)](https://github.com/TorchCraft/TorchCraft/blob/master/docs/user/bwapi_on_linux.md) + [linux torchcraft client](https://github.com/TorchCraft/TorchCraft/blob/master/docs/user/installation.md#installing-the-torch-client-linux)
+    - [ZeroBrain IDE](https://studio.zerobrane.com/download?not-this-time)
+    - [simple_dll.lua](https://github.com/TorchCraft/TorchCraft/blob/master/examples/simple_dll.lua) 코드 리뷰
 
 
 - 3회 (미정)
-  - 주어진 일꾼으로 자원캐기
+  - 마이크로 컨트롤 예제
     - 문제 정의
 
 ...(추가 예정)
