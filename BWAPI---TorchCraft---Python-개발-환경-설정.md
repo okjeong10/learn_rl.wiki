@@ -73,6 +73,7 @@ wine BWEnv.exe
 * 서버가 실행되면 스타크래프트의 윈도우 창이 뜨고 '응답없음' 상태 임
 
 ## torchcraft-py 클라이언트 실행
+### 커맨드라인
 ```bash
 cd torchcraft-py
 python examples/attack_weakest.py --ip=localhost --port=11111
@@ -80,5 +81,17 @@ python examples/attack_weakest.py --ip=localhost --port=11111
 # if can not find torchcraft-py.proto module
 PYTHONPATH=${pwd} python examples/attack_weakest.py --ip=localhost --port=11111
 ```
+### Pycharm IDE
+* File | Open... | torchcraft-py/ 폴더 선택
+* 인터프리터 선택
+  * File | Settings... | Project:torchcraft-py | Project Interpreter | 2.7.x 를 선택 후 Ok
+* 예제 스크립트의 파라메터 설정
+  * examples/attack_weakest.py 파일 우클릭 | Run 'attack_weakest' 실행
+    * 스크립트 파라메터 설정이 없어 에러 발생함
+  * Run | Edit Configurations... | Script Parameters 에 `--ip=localhost --port=11111` 입력 후 확인
+* TorchCraft 서버가 실행된 상태에서 Shift+F10 으로 실행시키거나 Shift+F9 로 디버깅 가능함
+
+## 기타
 * 클라이언트가 실행되면 서버의 윈도우 창에 플레이 되는 화면을 볼 수 있음
 * 실행 시 서버가 죽거나 매우 느릴 경우 torchcraft 의 버전이 맞는지 확인 필요함
+* StarCraft/bwapi-data/bwapi.ini 에서 종족, 맵 등을 설정할 수 있음
